@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Algerian Forest Fire Prediction</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                        url("https://images.unsplash.com/photo-1502082553048-f009c37129b9");
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 50px;
+            border-radius: 12px;
+            width: 600px;
+            max-width: 90%;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            font-size: 18px;
+            background-color: #ff5722;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #e64a19;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🌲 Algerian Forest Fire Prediction System 🔥</h1>
+
+        <p>
+            This project predicts the Fire Weather Index (FWI)
+            using the Algerian Forest Fires dataset.
+            Enter meteorological parameters and get instant fire risk prediction.
+        </p>
+
+        <!-- Button using url_for -->
+        <a href="{{ url_for('predict_datapoint') }}" class="btn">
+            Start Prediction
+        </a>
+
+    </div>
+
+</body>
+</html>
